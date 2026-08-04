@@ -20,7 +20,7 @@ void main() async {
   ));
 }
 
-checkIfLoggedInUser() async {
+Future<void> checkIfLoggedInUser() async {
   String? userToken =
       await SharedPrefHelper.getSecuredString(SharedPrefKeys.userToken);
   if (!userToken.isNullOrEmpty()) {
